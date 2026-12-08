@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iosdebug"
+version = "0.1.0"
+description = "User-mode ARM64 / Mach-O debug emulator for native iOS binaries"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+iosdebug = "iosdebug.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["iosdebug*"]
